@@ -1,0 +1,9 @@
+metric,L=10,L=1
+epochs,50,50
+final_train_mse,0.262849,0.294296
+final_test_mse,0.245934,0.294320
+best_test_mse,0.245934,0.285270
+final_snr_in_db,-2.254,-2.343
+final_snr_out_db,+3.514,+2.798
+final_snr_gain_db,+5.769,+5.141
+mean_snr_gain_db,+5.425,+4.884
